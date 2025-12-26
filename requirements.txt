@@ -1,0 +1,12 @@
+Flask==3.0.3
+Pillow>=10.2.0,<10.3.0
+opencv-python==4.10.0.84
+mediapipe==0.10.14
+numpy==1.26.4
+facenet-pytorch==2.6.0
+torch==2.2.2
+torchvision==0.17.2
+tensorflow-cpu==2.16.1
+deepface==0.0.92
+imagehash==4.3.1
+dlib==19.24.0
